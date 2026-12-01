@@ -1,0 +1,1610 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o (__divmodhi4)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o (__udivmodsi4)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o (__do_copy_data)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o (__muluhisi3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o) (__udivmodhi4)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o) (__umulhisi3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o (__ltsf2)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o (__divsf3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o) (__divsf3x)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o (__fixunssfsi)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o) (__fp_cmp)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_inf)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_nan)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_pscA)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_pscB)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o) (__fp_round)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o) (__fp_split3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o) (__fp_zero)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o (__gtsf2)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o (__mulsf3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o) (__mulsf3x)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                              C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o (exit)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o (_snprintf_cdopsuxX)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__vsnprintf)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__fmt_d_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__fmt_o_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__fmt_s_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o) (__cvt_u)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__fmt_x_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__pop_int_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o) (__pad)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o) (fputc)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o) (strlen)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o) (tolower)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o) (toupper)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o) (__errno_val)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o) (_Exit)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o) (__vfprintf)
+C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o (eeprom_read_dword)
+C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+                              CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o (eeprom_update_dword)
+C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+                              C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o) (eeprom_read_blraw)
+C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+                              C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o) (eeprom_update_byte)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o) (_exit)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__prologue_saves__)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o) (__epilogue_restores__)
+
+Allocating common symbols
+Common symbol       size              file
+
+__errno_val         0x2               c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ .bss           0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ .text          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .text.ssd1306_draw_pixel
+                0x0000000000000000       0x92 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .text.ssd1306_draw_line
+                0x0000000000000000      0x15c CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .text.ssd1306_draw_rect
+                0x0000000000000000      0x124 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .text.ssd1306_set_contrast
+                0x0000000000000000       0x22 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .text.ssd1306_display_on
+                0x0000000000000000       0x26 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .stack.descriptors
+                0x0000000000000000       0x6a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .stack.descriptors
+                0x0000000000000000       0x31 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .stack.descriptors
+                0x0000000000000000       0x18 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .stack.descriptors
+                0x0000000000000000       0x32 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .stack.descriptors
+                0x0000000000000000       0x2f c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+ .stack.descriptors
+                0x0000000000000000       0x2a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .stack.descriptors
+                0x0000000000000000       0x31 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x73 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .stack.descriptors
+                0x0000000000000000       0x3f c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .text.__sio_snprintf_dosux
+                0x0000000000000000       0x1a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .stack.descriptors
+                0x0000000000000000       0x2a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .stack.descriptors
+                0x0000000000000000       0x91 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .stack.descriptors
+                0x0000000000000000       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .stack.descriptors
+                0x0000000000000000       0x2e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .text.__tolower_l
+                0x0000000000000000        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .stack.descriptors
+                0x0000000000000000       0x2e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .text.__toupper_l
+                0x0000000000000000        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+ .stack.descriptors
+                0x0000000000000000       0x18 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+ .text          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .data          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .bss           0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .stack.descriptors
+                0x0000000000000000       0x3e C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .text          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .data          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .bss           0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .stack.descriptors
+                0x0000000000000000       0x42 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .text          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .data          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .bss           0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .stack.descriptors
+                0x0000000000000000       0x3e C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .text          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+ .data          0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+ .bss           0x0000000000000000        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+ .stack.descriptors
+                0x0000000000000000       0x3f C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x0000000000000000 0x0000000000008000 xr
+data             0x0000000000800100 0x0000000000000800 rw !x
+eeprom           0x0000000000810000 0x0000000000000400 rw !x
+fuse             0x0000000000820000 0x0000000000000003 rw !x
+lock             0x0000000000830000 0x0000000000000400 rw !x
+signature        0x0000000000840000 0x0000000000000400 rw !x
+user_signatures  0x0000000000850000 0x0000000000000400 rw !x
+bootrow          0x0000000000860000 0x0000000000000400 rw !x
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+                0x0000000000000001                __MPLAB_BUILD = 0x1
+LOAD CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+LOAD CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+LOAD CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+LOAD CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+LOAD CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+LOAD CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+START GROUP
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a
+LOAD C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a
+END GROUP
+                [0x0000000000000000]                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x0000000000800100]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x0000000000008000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x0000000000000800]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x0000000000000400]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x0000000000000003]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x0000000000000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x0000000000000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __BOOTROW_REGION_LENGTH__ = DEFINED (__BOOTROW_REGION_LENGTH__)?__BOOTROW_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x0000000000000000      0x126
+ *(.vectors)
+ .vectors       0x0000000000000000       0xb4 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+                0x0000000000000000                __vector_default
+                0x0000000000000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+ *(.dinit)
+ .dinit         0x00000000000000b4       0x1d data_init
+                0x00000000000000d2                . = ALIGN (0x2)
+ *fill*         0x00000000000000d1        0x1 
+                0x00000000000000d2                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000000000000d2        0x0 linker stubs
+ *(.trampolines*)
+                0x00000000000000d2                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+                0x00000000000000d2                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000000000000d2                __ctors_start = .
+ *(.ctors)
+                0x00000000000000d2                __ctors_end = .
+                0x00000000000000d2                __dtors_start = .
+ *(.dtors)
+                0x00000000000000d2                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x00000000000000d2        0x0 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+                0x00000000000000d2                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000000000000d2        0xc C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x00000000000000de       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_copy_data.o)
+                0x00000000000000de                __do_copy_data
+                0x000000000000010c                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000000000000011a        0x8 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ *(.init9)
+                0x0000000000000122                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x0000000000000122        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+                0x0000000000000122                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x0000000000000122        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+                0x0000000000000126                _etext = .
+
+.data           0x0000000000800100        0x0 load address 0x0000000000000126
+                [!provide]                        PROVIDE (__data_start, .)
+ *(.gnu.linkonce.d*)
+ *(.gnu.linkonce.r*)
+                0x0000000000800100                . = ALIGN (0x2)
+                0x0000000000800100                _edata = .
+                [!provide]                        PROVIDE (__data_end, .)
+
+.bss            0x0000000000800100        0x2
+                [!provide]                        PROVIDE (__bss_start, .)
+ *(COMMON)
+ COMMON         0x0000000000800100        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+                0x0000000000800100                __errno_val
+                [!provide]                        PROVIDE (__bss_end, .)
+                0x0000000000000126                __data_load_start = LOADADDR (.data)
+                0x0000000000000126                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0000000000800102        0x0
+                [!provide]                        PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                        PROVIDE (__noinit_end, .)
+                0x0000000000800102                _end = .
+
+.eeprom         0x0000000000810000        0x4
+ *(.eeprom*)
+ .eeprom        0x0000000000810000        0x4 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+                0x0000000000810004                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.bootrow
+ *(.bootrow*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x2f
+ *(.comment)
+ .comment       0x0000000000000000       0x2f CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+                                         0x30 (size before relaxing)
+ .comment       0x000000000000002f       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .comment       0x000000000000002f       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+
+.stack.descriptors.hdr
+                0x0000000000000000      0x24c
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+ .stack.descriptors.hdr
+                0x000000000000000e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+ .stack.descriptors.hdr
+                0x000000000000001c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+ .stack.descriptors.hdr
+                0x000000000000002a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+ .stack.descriptors.hdr
+                0x0000000000000038        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+ .stack.descriptors.hdr
+                0x0000000000000046        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .stack.descriptors.hdr
+                0x0000000000000054        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .stack.descriptors.hdr
+                0x0000000000000062        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .stack.descriptors.hdr
+                0x0000000000000070        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .stack.descriptors.hdr
+                0x000000000000007e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .stack.descriptors.hdr
+                0x000000000000008c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .stack.descriptors.hdr
+                0x000000000000009a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .stack.descriptors.hdr
+                0x00000000000000a8        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .stack.descriptors.hdr
+                0x00000000000000b6        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .stack.descriptors.hdr
+                0x00000000000000c4        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .stack.descriptors.hdr
+                0x00000000000000d2        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .stack.descriptors.hdr
+                0x00000000000000e0        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .stack.descriptors.hdr
+                0x00000000000000ee        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+ .stack.descriptors.hdr
+                0x00000000000000fc        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .stack.descriptors.hdr
+                0x000000000000010a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .stack.descriptors.hdr
+                0x0000000000000118        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .stack.descriptors.hdr
+                0x0000000000000126        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .stack.descriptors.hdr
+                0x0000000000000134        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .stack.descriptors.hdr
+                0x0000000000000142        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .stack.descriptors.hdr
+                0x0000000000000150        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .stack.descriptors.hdr
+                0x000000000000015e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .stack.descriptors.hdr
+                0x000000000000016c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .stack.descriptors.hdr
+                0x000000000000017a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .stack.descriptors.hdr
+                0x0000000000000188        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .stack.descriptors.hdr
+                0x0000000000000196        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .stack.descriptors.hdr
+                0x00000000000001a4        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .stack.descriptors.hdr
+                0x00000000000001b2        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .stack.descriptors.hdr
+                0x00000000000001c0        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .stack.descriptors.hdr
+                0x00000000000001ce        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .stack.descriptors.hdr
+                0x00000000000001dc        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+ .stack.descriptors.hdr
+                0x00000000000001ea        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .stack.descriptors.hdr
+                0x00000000000001f8        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+ .stack.descriptors.hdr
+                0x0000000000000206        0xe C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .stack.descriptors.hdr
+                0x0000000000000214        0xe C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .stack.descriptors.hdr
+                0x0000000000000222        0xe C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .stack.descriptors.hdr
+                0x0000000000000230        0xe C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+ .stack.descriptors.hdr
+                0x000000000000023e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_exit.o)
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(errno.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x230
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x90 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_aranges
+                0x0000000000000090       0x38 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_aranges
+                0x00000000000000c8       0x40 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_aranges
+                0x0000000000000108       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_aranges
+                0x0000000000000138       0x48 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_aranges
+                0x0000000000000180       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .debug_aranges
+                0x00000000000001b0       0x20 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .debug_aranges
+                0x00000000000001d0       0x20 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .debug_aranges
+                0x00000000000001f0       0x20 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .debug_aranges
+                0x0000000000000210       0x20 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x281e
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000      0x8ea C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ .debug_info    0x00000000000008ea      0xa7a CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_info    0x0000000000001364      0x311 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_info    0x0000000000001675      0x442 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_info    0x0000000000001ab7      0x2de CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_info    0x0000000000001d95      0x3d5 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_info    0x000000000000216a      0x40b CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .debug_info    0x0000000000002575       0xaa C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .debug_info    0x000000000000261f       0xab C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .debug_info    0x00000000000026ca       0xaa C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .debug_info    0x0000000000002774       0xaa C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+
+.debug_abbrev   0x0000000000000000      0xe18
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000      0x86e C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ .debug_abbrev  0x000000000000086e      0x211 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_abbrev  0x0000000000000a7f       0x76 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_abbrev  0x0000000000000af5       0xb1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_abbrev  0x0000000000000ba6       0xac CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_abbrev  0x0000000000000c52       0xe8 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_abbrev  0x0000000000000d3a       0x8e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .debug_abbrev  0x0000000000000dc8       0x14 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .debug_abbrev  0x0000000000000ddc       0x14 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .debug_abbrev  0x0000000000000df0       0x14 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .debug_abbrev  0x0000000000000e04       0x14 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+
+.debug_line     0x0000000000000000     0x14fa
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000      0x1a6 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ .debug_line    0x00000000000001a6      0x7f8 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_line    0x000000000000099e      0x16a CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_line    0x0000000000000b08      0x1ef CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_line    0x0000000000000cf7      0x126 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_line    0x0000000000000e1d      0x20b CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_line    0x0000000000001028      0x28e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+ .debug_line    0x00000000000012b6       0x68 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+ .debug_line    0x000000000000131e       0x7b C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+ .debug_line    0x0000000000001399       0xab C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+ .debug_line    0x0000000000001444       0xb6 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+
+.debug_frame    0x0000000000000000      0x5d0
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000      0x20c CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_frame   0x000000000000020c       0xbc CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_frame   0x00000000000002c8       0xb4 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_frame   0x000000000000037c       0xa4 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_frame   0x0000000000000420      0x128 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_frame   0x0000000000000548       0x88 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.debug_str      0x0000000000000000      0x328
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x318 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+ .debug_str     0x0000000000000318        0x8 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_str     0x0000000000000320        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_str     0x0000000000000320        0x8 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_str     0x0000000000000328        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_str     0x0000000000000328        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_str     0x0000000000000328        0x0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x150
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x80 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+ .debug_ranges  0x0000000000000080       0x28 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+ .debug_ranges  0x00000000000000a8       0x30 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+ .debug_ranges  0x00000000000000d8       0x20 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+ .debug_ranges  0x00000000000000f8       0x38 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+ .debug_ranges  0x0000000000000130       0x20 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(C:\Embedded\Opgave-5\out\SSD1306Display\default.elf elf32-avr)
+LOAD linker stubs
+LOAD data_init
+
+.note.gnu.avr.deviceinfo
+                0x0000000000000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x0000000000000000       0x40 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+
+.bss.downCount  0x000000000080023f        0x2
+ .bss.downCount
+                0x000000000080023f        0x2 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+
+.bss.upCount    0x0000000000800241        0x2
+ .bss.upCount   0x0000000000800241        0x2 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+
+.bss.buffer     0x000000000080018f       0x80
+ .bss.buffer    0x000000000080018f       0x80 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+
+.bss.head       0x0000000000800245        0x1
+ .bss.head      0x0000000000800245        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+
+.bss.tail       0x0000000000800246        0x1
+ .bss.tail      0x0000000000800246        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+
+.bss.overrunCount
+                0x0000000000800243        0x2
+ .bss.overrunCount
+                0x0000000000800243        0x2 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+
+.bss.lostValue  0x0000000000800247        0x1
+ .bss.lostValue
+                0x0000000000800247        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+
+.bss.lostPending
+                0x0000000000800248        0x1
+ .bss.lostPending
+                0x0000000000800248        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+
+.bss.totalSeconds
+                0x0000000000800237        0x4
+ .bss.totalSeconds
+                0x0000000000800237        0x4 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+
+.bss.receiveState
+                0x0000000000800249        0x1
+ .bss.receiveState
+                0x0000000000800249        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+
+.bss.usernamePending
+                0x000000000080024a        0x1
+ .bss.usernamePending
+                0x000000000080024a        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+
+.bss.savedMinutes
+                0x000000000080023b        0x4
+ .bss.savedMinutes
+                0x000000000080023b        0x4 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.bss.lastFive   0x0000000000800232        0x5
+ .bss.lastFive  0x0000000000800232        0x5 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.bss.lastFiveIndex
+                0x000000000080024b        0x1
+ .bss.lastFiveIndex
+                0x000000000080024b        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.bss.displayReady
+                0x000000000080024c        0x1
+ .bss.displayReady
+                0x000000000080024c        0x1 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+progmem.data.font5x7
+                0x0000000000000126      0x127
+ progmem.data.font5x7
+                0x0000000000000126      0x127 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.vfpfcnvrt
+                0x000000000000024e      0x3fc
+ .text.vfpfcnvrt
+                0x000000000000024e      0x3fc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+                0x000000000000024e                vfpfcnvrt
+
+.text.ssd1306_init
+                0x000000000000064a      0x30a
+ .text.ssd1306_init
+                0x000000000000064a      0x30a CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+                0x000000000000064a                ssd1306_init
+
+.text.DisplayUpdate
+                0x0000000000000954      0x2c4
+ .text.DisplayUpdate
+                0x0000000000000954      0x2c4 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.text.twi_init  0x0000000000000c18      0x256
+ .text.twi_init
+                0x0000000000000c18      0x256 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.__fmt_x   0x0000000000000e6e      0x1dc
+ .text.__fmt_x  0x0000000000000e6e      0x1dc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_x.o)
+                0x0000000000000e6e                __fmt_x_needed
+                0x0000000000000e6e                __fmt_x
+
+.text.main      0x000000000000104a      0x1da
+ .text.main     0x000000000000104a      0x1da CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+                0x000000000000104a                main
+
+.text.ssd1306_write_line
+                0x0000000000001224      0x10a
+ .text.ssd1306_write_line
+                0x0000000000001224      0x10a CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+                0x0000000000001224                ssd1306_write_line
+
+.text.__fmt_d   0x000000000000132e       0xe4
+ .text.__fmt_d  0x000000000000132e       0xe4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_d.o)
+                0x000000000000132e                __fmt_d
+                0x000000000000132e                __fmt_d_needed
+
+.text           0x0000000000001412       0xde
+ .text          0x0000000000001412       0xde c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3x.o)
+                0x0000000000001412                __divsf3x
+                0x000000000000143a                __divsf3_pse
+
+.text           0x00000000000014f0       0xd4
+ .text          0x00000000000014f0       0xd4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3x.o)
+                0x00000000000014f0                __mulsf3x
+                0x0000000000001516                __mulsf3_pse
+
+.text.UART1_SendNumber
+                0x00000000000015c4       0xd2
+ .text.UART1_SendNumber
+                0x00000000000015c4       0xd2 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+                0x00000000000015c4                UART1_SendNumber
+
+.text.__pop_int
+                0x0000000000001696       0xd0
+ .text.__pop_int
+                0x0000000000001696       0xd0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__pop_int.o)
+                0x0000000000001696                __pop_int_needed
+                0x0000000000001696                __pop_int
+
+.text.twi_start
+                0x0000000000001766       0xce
+ .text.twi_start
+                0x0000000000001766       0xce CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.__cvt_u   0x0000000000001834       0xca
+ .text.__cvt_u  0x0000000000001834       0xca c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+                0x0000000000001834                __cvt_u
+
+.text.__vector_1
+                0x00000000000018fe       0xbe
+ .text.__vector_1
+                0x00000000000018fe       0xbe CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+                0x00000000000018fe                __vector_1
+
+.text.Timer1_Init
+                0x00000000000019bc       0xbe
+ .text.Timer1_Init
+                0x00000000000019bc       0xbe CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+                0x00000000000019bc                Timer1_Init
+
+.text.SaveMinutesIfNeeded
+                0x0000000000001a7a       0xb2
+ .text.SaveMinutesIfNeeded
+                0x0000000000001a7a       0xb2 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.text.__fmt_o   0x0000000000001b2c       0xb2
+ .text.__fmt_o  0x0000000000001b2c       0xb2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_o.o)
+                0x0000000000001b2c                __fmt_o
+                0x0000000000001b2c                __fmt_o_needed
+
+.text.i2c_write_packet
+                0x0000000000001bde       0xa0
+ .text.i2c_write_packet
+                0x0000000000001bde       0xa0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.ExtInt_Init
+                0x0000000000001c7e       0xa0
+ .text.ExtInt_Init
+                0x0000000000001c7e       0xa0 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+                0x0000000000001c7e                ExtInt_Init
+
+.text.fputc     0x0000000000001d1e       0x98
+ .text.fputc    0x0000000000001d1e       0x98 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(fputc.o)
+                0x0000000000001d1e                fputc
+                0x0000000000001d1e                putc
+
+.text.__fmt_u   0x0000000000001db6       0x8e
+ .text.__fmt_u  0x0000000000001db6       0x8e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_u.o)
+                0x0000000000001db6                __fmt_u_needed
+                0x0000000000001db6                __fmt_u
+
+.text.__vector_18
+                0x0000000000001e44       0x86
+ .text.__vector_18
+                0x0000000000001e44       0x86 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+                0x0000000000001e44                __vector_18
+
+.text.ssd1306_clear_line
+                0x0000000000001eca       0x82
+ .text.ssd1306_clear_line
+                0x0000000000001eca       0x82 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+                0x0000000000001eca                ssd1306_clear_line
+
+.text.__vector_11
+                0x0000000000001f4c       0x7c
+ .text.__vector_11
+                0x0000000000001f4c       0x7c CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+                0x0000000000001f4c                __vector_11
+
+.text.__vsnprintf
+                0x0000000000001fc8       0x74
+ .text.__vsnprintf
+                0x0000000000001fc8       0x74 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vsnprintf.o)
+                0x0000000000001fc8                __vsnprintf
+
+.text.RingBuffer_PushFromISR
+                0x000000000000203c       0x72
+ .text.RingBuffer_PushFromISR
+                0x000000000000203c       0x72 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+                0x000000000000203c                RingBuffer_PushFromISR
+
+.text.__pad     0x00000000000020ae       0x72
+ .text.__pad    0x00000000000020ae       0x72 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+                0x00000000000020ae                __pad
+
+.text.ssd1306_clear
+                0x0000000000002120       0x70
+ .text.ssd1306_clear
+                0x0000000000002120       0x70 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+                0x0000000000002120                ssd1306_clear
+
+.text.UART_Init
+                0x0000000000002190       0x70
+ .text.UART_Init
+                0x0000000000002190       0x70 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+                0x0000000000002190                UART_Init
+
+.text.__printf_core
+                0x0000000000002200       0x68
+ .text.__printf_core
+                0x0000000000002200       0x68 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+                0x0000000000002200                __printf_core
+
+.text           0x0000000000002268       0x5e
+ .text          0x0000000000002268       0x5e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fixunssfsi.o)
+                0x0000000000002268                __fixunssfsi
+
+.text.read_prec_or_width
+                0x00000000000022c6       0x5c
+ .text.read_prec_or_width
+                0x00000000000022c6       0x5c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+
+.text.Timer1_GetSeconds
+                0x0000000000002322       0x58
+ .text.Timer1_GetSeconds
+                0x0000000000002322       0x58 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Timer\Timer.c.o
+                0x0000000000002322                Timer1_GetSeconds
+
+.text.twi_write_byte
+                0x000000000000237a       0x54
+ .text.twi_write_byte
+                0x000000000000237a       0x54 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.RingBuffer_TakeLostValue
+                0x00000000000023ce       0x54
+ .text.RingBuffer_TakeLostValue
+                0x00000000000023ce       0x54 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+                0x00000000000023ce                RingBuffer_TakeLostValue
+
+.text.__fmt_s   0x0000000000002422       0x54
+ .text.__fmt_s  0x0000000000002422       0x54 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+                0x0000000000002422                __fmt_s
+                0x0000000000002422                __fmt_0_needed
+                0x0000000000002422                __fmt_s_needed
+
+.text.RingBuffer_Pop
+                0x0000000000002476       0x4e
+ .text.RingBuffer_Pop
+                0x0000000000002476       0x4e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+                0x0000000000002476                RingBuffer_Pop
+
+.text           0x00000000000024c4       0x48
+ .text          0x00000000000024c4       0x48 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_cmp.o)
+                0x00000000000024c4                __fp_cmp
+
+.text.libgcc.div
+                0x000000000000250c       0x44
+ .text.libgcc.div
+                0x000000000000250c       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodsi4.o)
+                0x000000000000250c                __udivmodsi4
+
+.text           0x0000000000002550       0x44
+ .text          0x0000000000002550       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_split3.o)
+                0x0000000000002550                __fp_split3
+                0x0000000000002560                __fp_splitA
+
+.text.RingBuffer_Init
+                0x0000000000002594       0x42
+ .text.RingBuffer_Init
+                0x0000000000002594       0x42 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+                0x0000000000002594                RingBuffer_Init
+
+.text.__fmt_state
+                0x00000000000025d6       0x40
+ .text.__fmt_state
+                0x00000000000025d6       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+                0x00000000000025d6                __fmt_state
+
+.text.ExtInt_GetDownCount
+                0x0000000000002616       0x3e
+ .text.ExtInt_GetDownCount
+                0x0000000000002616       0x3e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+                0x0000000000002616                ExtInt_GetDownCount
+
+.text.ExtInt_GetUpCount
+                0x0000000000002654       0x3e
+ .text.ExtInt_GetUpCount
+                0x0000000000002654       0x3e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\ExtInt\ExtInt.c.o
+                0x0000000000002654                ExtInt_GetUpCount
+
+.text.RingBuffer_GetOverrunCount
+                0x0000000000002692       0x3e
+ .text.RingBuffer_GetOverrunCount
+                0x0000000000002692       0x3e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\RingBuffer\RingBuffer.c.o
+                0x0000000000002692                RingBuffer_GetOverrunCount
+
+.text.UART1_SendString
+                0x00000000000026d0       0x3e
+ .text.UART1_SendString
+                0x00000000000026d0       0x3e CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+                0x00000000000026d0                UART1_SendString
+
+.text.__out     0x000000000000270e       0x3a
+ .text.__out    0x000000000000270e       0x3a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+                0x000000000000270e                __out
+
+.text.libgcc.prologue
+                0x0000000000002748       0x38
+ .text.libgcc.prologue
+                0x0000000000002748       0x38 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_prologue.o)
+                0x0000000000002748                __prologue_saves__
+
+.text.UART1_SendByte
+                0x0000000000002780       0x36
+ .text.UART1_SendByte
+                0x0000000000002780       0x36 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+                0x0000000000002780                UART1_SendByte
+
+.text.UART_TakeUsernameRequest
+                0x00000000000027b6       0x36
+ .text.UART_TakeUsernameRequest
+                0x00000000000027b6       0x36 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Uart\Uart.c.o
+                0x00000000000027b6                UART_TakeUsernameRequest
+
+.text.libgcc.prologue
+                0x00000000000027ec       0x36
+ .text.libgcc.prologue
+                0x00000000000027ec       0x36 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_epilogue.o)
+                0x00000000000027ec                __epilogue_restores__
+
+.text.__vfprintf
+                0x0000000000002822       0x30
+ .text.__vfprintf
+                0x0000000000002822       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__int_vfprintf.o)
+                0x0000000000002822                __vfprintf
+
+.text.libgcc.div
+                0x0000000000002852       0x28
+ .text.libgcc.div
+                0x0000000000002852       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_divmodhi4.o)
+                0x0000000000002852                _div
+                0x0000000000002852                __divmodhi4
+
+.text.libgcc.div
+                0x000000000000287a       0x28
+ .text.libgcc.div
+                0x000000000000287a       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_udivmodhi4.o)
+                0x000000000000287a                __udivmodhi4
+
+.text.__wrap_snprintf
+                0x00000000000028a2       0x28
+ .text.__wrap_snprintf
+                0x00000000000028a2       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__sio_snprintf_dosux.o)
+                0x00000000000028a2                _snprintf_cdopsuxX
+
+.text.ssd1306_write_cmd
+                0x00000000000028ca       0x24
+ .text.ssd1306_write_cmd
+                0x00000000000028ca       0x24 CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.avrlibc   0x00000000000028ee       0x24
+ .text.avrlibc  0x00000000000028ee       0x24 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_byte.o)
+                0x00000000000028ee                eeprom_update_byte
+                0x00000000000028f0                eeprom_update_r18
+
+.text           0x0000000000002912       0x22
+ .text          0x0000000000002912       0x22 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_round.o)
+                0x0000000000002912                __fp_round
+
+.text.avrlibc   0x0000000000002934       0x20
+ .text.avrlibc  0x0000000000002934       0x20 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_block.o)
+                0x0000000000002934                eeprom_read_block
+                0x0000000000002938                eeprom_read_blraw
+
+.text.libgcc.mul
+                0x0000000000002954       0x1e
+ .text.libgcc.mul
+                0x0000000000002954       0x1e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_umulhisi3.o)
+                0x0000000000002954                __umulhisi3
+
+.text.strlen    0x0000000000002972       0x1c
+ .text.strlen   0x0000000000002972       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(strlen.o)
+                0x0000000000002972                strlen
+
+.text.twi_stop  0x000000000000298e       0x1a
+ .text.twi_stop
+                0x000000000000298e       0x1a CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\Src\Display\ssd1306_328pb.c.o
+
+.text.avrlibc   0x00000000000029a8       0x18
+ .text.avrlibc  0x00000000000029a8       0x18 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eeupd_dword.o)
+                0x00000000000029a8                eeprom_update_float
+                0x00000000000029a8                eeprom_update_dword
+
+.text.libgcc.mul
+                0x00000000000029c0       0x16
+ .text.libgcc.mul
+                0x00000000000029c0       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avr5\libgcc.a(_muluhisi3.o)
+                0x00000000000029c0                __muluhisi3
+
+.text.exit      0x00000000000029d6       0x16
+ .text.exit     0x00000000000029d6       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x00000000000029d6                exit
+
+.text.toupper   0x00000000000029ec       0x12
+ .text.toupper  0x00000000000029ec       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(toupper.o)
+                0x00000000000029ec                toupper
+
+.text.tolower   0x00000000000029fe       0x10
+ .text.tolower  0x00000000000029fe       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(tolower.o)
+                0x00000000000029fe                tolower
+
+.text           0x0000000000002a0e        0xe
+ .text          0x0000000000002a0e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscA.o)
+                0x0000000000002a0e                __fp_pscA
+
+.text           0x0000000000002a1c        0xe
+ .text          0x0000000000002a1c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_pscB.o)
+                0x0000000000002a1c                __fp_pscB
+
+.text           0x0000000000002a2a        0xe
+ .text          0x0000000000002a2a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_zero.o)
+                0x0000000000002a2a                __fp_zero
+                0x0000000000002a2c                __fp_szero
+
+.text           0x0000000000002a38        0xc
+ .text          0x0000000000002a38        0xc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_inf.o)
+                0x0000000000002a38                __fp_inf
+
+.text.avrlibc   0x0000000000002a44        0xc
+ .text.avrlibc  0x0000000000002a44        0xc C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5\libatmega328pb.a(eerd_dword.o)
+                0x0000000000002a44                eeprom_read_float
+                0x0000000000002a44                eeprom_read_dword
+
+.text           0x0000000000002a50        0xa
+ .text          0x0000000000002a50        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(cmpsf2.o)
+                0x0000000000002a50                __nesf2
+                0x0000000000002a50                __eqsf2
+                0x0000000000002a50                __cmpsf2
+                0x0000000000002a50                __ltsf2
+                0x0000000000002a50                __lesf2
+
+.text           0x0000000000002a5a        0xa
+ .text          0x0000000000002a5a        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(gesf2.o)
+                0x0000000000002a5a                __gesf2
+                0x0000000000002a5a                __gtsf2
+
+.text           0x0000000000002a64        0x8
+ .text          0x0000000000002a64        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(divsf3.o)
+                0x0000000000002a64                __divsf3
+
+.text           0x0000000000002a6c        0x8
+ .text          0x0000000000002a6c        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(mulsf3.o)
+                0x0000000000002a6c                __mulsf3
+
+.text           0x0000000000002a74        0x6
+ .text          0x0000000000002a74        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libm.a(fp_nan.o)
+                0x0000000000002a74                __fp_nan
+
+.text           0x0000000000002a7a        0x4
+ .text          0x0000000000002a7a        0x4 C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8/avr/lib/avr5/crtatmega328pb.o
+                0x0000000000002a7a                __vector_38
+                0x0000000000002a7a                __vector_22
+                0x0000000000002a7a                __vector_28
+                0x0000000000002a7a                __vector_32
+                0x0000000000002a7a                __vector_34
+                0x0000000000002a7a                __vector_24
+                0x0000000000002a7a                __vector_12
+                0x0000000000002a7a                __bad_interrupt
+                0x0000000000002a7a                __vector_6
+                0x0000000000002a7a                __vector_31
+                0x0000000000002a7a                __vector_35
+                0x0000000000002a7a                __vector_39
+                0x0000000000002a7a                __vector_3
+                0x0000000000002a7a                __vector_23
+                0x0000000000002a7a                __vector_30
+                0x0000000000002a7a                __vector_25
+                0x0000000000002a7a                __vector_13
+                0x0000000000002a7a                __vector_17
+                0x0000000000002a7a                __vector_19
+                0x0000000000002a7a                __vector_7
+                0x0000000000002a7a                __vector_41
+                0x0000000000002a7a                __vector_43
+                0x0000000000002a7a                __vector_27
+                0x0000000000002a7a                __vector_5
+                0x0000000000002a7a                __vector_33
+                0x0000000000002a7a                __vector_37
+                0x0000000000002a7a                __vector_4
+                0x0000000000002a7a                __vector_44
+                0x0000000000002a7a                __vector_9
+                0x0000000000002a7a                __vector_2
+                0x0000000000002a7a                __vector_21
+                0x0000000000002a7a                __vector_15
+                0x0000000000002a7a                __vector_36
+                0x0000000000002a7a                __vector_29
+                0x0000000000002a7a                __vector_40
+                0x0000000000002a7a                __vector_8
+                0x0000000000002a7a                __vector_26
+                0x0000000000002a7a                __vector_14
+                0x0000000000002a7a                __vector_10
+                0x0000000000002a7a                __vector_16
+                0x0000000000002a7a                __vector_20
+                0x0000000000002a7a                __vector_42
+
+.text._Exit     0x0000000000002a7e        0x4
+ .text._Exit    0x0000000000002a7e        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(_Exit.o)
+                0x0000000000002a7e                _Exit
+
+.text.__dummy_fini
+                0x0000000000002a82        0x2
+ .text.__dummy_fini
+                0x0000000000002a82        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x0000000000002a82                _fini
+
+.text.__dummy_funcs_on_exit
+                0x0000000000002a84        0x2
+ .text.__dummy_funcs_on_exit
+                0x0000000000002a84        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x0000000000002a84                __funcs_on_exit
+
+.text.__dummy_simulator_exit
+                0x0000000000002a86        0x2
+ .text.__dummy_simulator_exit
+                0x0000000000002a86        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(exit.o)
+                0x0000000000002a86                __simulator_exit
+
+.rodata         0x0000000000800102       0x8d load address 0x0000000000002a88
+ .rodata        0x0000000000800102       0x8d CMakeFiles\SSD1306Display_default_default_XC8_compile.dir\C_\Embedded\Opgave-5\main.c.o
+
+.rodata.state_table
+                0x000000000080020f       0x16 load address 0x0000000000002b15
+ .rodata.state_table
+                0x000000000080020f       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)
+
+.rodata.nuls.2781
+                0x0000000000800225        0x7 load address 0x0000000000002b2b
+ .rodata.nuls.2781
+                0x0000000000800225        0x7 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__fmt_s.o)
+
+.rodata.nilstr.2962
+                0x000000000080022c        0x6 load address 0x0000000000002b32
+ .rodata.nilstr.2962
+                0x000000000080022c        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avr5\libc.a(__printf_core.o)

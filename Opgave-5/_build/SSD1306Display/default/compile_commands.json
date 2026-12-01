@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Embedded/Opgave-5/_build/SSD1306Display/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\SSD1306Display_default_default_XC8_compile.dir\\C_\\Embedded\\Opgave-5\\Src\\Display\\ssd1306_328pb.c.o -c C:\\Embedded\\Opgave-5\\Src\\Display\\ssd1306_328pb.c",
+  "file": "C:/Embedded/Opgave-5/Src/Display/ssd1306_328pb.c",
+  "output": "C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir/C_/Embedded/Opgave-5/Src/Display/ssd1306_328pb.c.o"
+},
+{
+  "directory": "C:/Embedded/Opgave-5/_build/SSD1306Display/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\SSD1306Display_default_default_XC8_compile.dir\\C_\\Embedded\\Opgave-5\\Src\\ExtInt\\ExtInt.c.o -c C:\\Embedded\\Opgave-5\\Src\\ExtInt\\ExtInt.c",
+  "file": "C:/Embedded/Opgave-5/Src/ExtInt/ExtInt.c",
+  "output": "C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir/C_/Embedded/Opgave-5/Src/ExtInt/ExtInt.c.o"
+},
+{
+  "directory": "C:/Embedded/Opgave-5/_build/SSD1306Display/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\SSD1306Display_default_default_XC8_compile.dir\\C_\\Embedded\\Opgave-5\\Src\\RingBuffer\\RingBuffer.c.o -c C:\\Embedded\\Opgave-5\\Src\\RingBuffer\\RingBuffer.c",
+  "file": "C:/Embedded/Opgave-5/Src/RingBuffer/RingBuffer.c",
+  "output": "C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir/C_/Embedded/Opgave-5/Src/RingBuffer/RingBuffer.c.o"
+},
+{
+  "directory": "C:/Embedded/Opgave-5/_build/SSD1306Display/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\SSD1306Display_default_default_XC8_compile.dir\\C_\\Embedded\\Opgave-5\\Src\\Timer\\Timer.c.o -c C:\\Embedded\\Opgave-5\\Src\\Timer\\Timer.c",
+  "file": "C:/Embedded/Opgave-5/Src/Timer/Timer.c",
+  "output": "C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir/C_/Embedded/Opgave-5/Src/Timer/Timer.c.o"
+},
+{
+  "directory": "C:/Embedded/Opgave-5/_build/SSD1306Display/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\SSD1306Display_default_default_XC8_compile.dir\\C_\\Embedded\\Opgave-5\\Src\\Uart\\Uart.c.o -c C:\\Embedded\\Opgave-5\\Src\\Uart\\Uart.c",
+  "file": "C:/Embedded/Opgave-5/Src/Uart/Uart.c",
+  "output": "C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir/C_/Embedded/Opgave-5/Src/Uart/Uart.c.o"
+},
+{
+  "directory": "C:/Embedded/Opgave-5/_build/SSD1306Display/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__ATmega328PB__ -c -mcpu=ATmega328PB -x c -mdfp=C:/Users/madss/.mchp_packs/Microchip/ATmega_DFP/3.6.299/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\SSD1306Display_default_default_XC8_compile.dir\\C_\\Embedded\\Opgave-5\\main.c.o -c C:\\Embedded\\Opgave-5\\main.c",
+  "file": "C:/Embedded/Opgave-5/main.c",
+  "output": "C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir/C_/Embedded/Opgave-5/main.c.o"
+}
+]

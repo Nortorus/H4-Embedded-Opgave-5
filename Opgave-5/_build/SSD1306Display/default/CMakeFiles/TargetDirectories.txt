@@ -1,0 +1,4 @@
+C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_default_XC8_compile.dir
+C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/SSD1306Display_default_image_D__6I93t.dir
+C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/edit_cache.dir
+C:/Embedded/Opgave-5/_build/SSD1306Display/default/CMakeFiles/rebuild_cache.dir
